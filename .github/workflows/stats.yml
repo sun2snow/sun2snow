@@ -37,7 +37,7 @@ jobs:
       # An empty core_version uses the action's lockfile-pinned bundled core.
       # Never pass a PAT: the built-in token only has access to this public repo.
       - name: Generate dark activity card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: stats
           core_version: ''
@@ -48,7 +48,7 @@ jobs:
           fail_on_error: 'true'
 
       - name: Generate light activity card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: stats
           core_version: ''
@@ -59,7 +59,7 @@ jobs:
           fail_on_error: 'true'
 
       - name: Generate dark language card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: top-langs
           core_version: ''
@@ -70,7 +70,7 @@ jobs:
           fail_on_error: 'true'
 
       - name: Generate light language card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: top-langs
           core_version: ''
